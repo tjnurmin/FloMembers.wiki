@@ -6,7 +6,7 @@
 * labels and dropdown values defined in custom_values
 * values get saved in applications/tblmembers
 
-## groups
+## Groups
 * only a super-admin or 1st level view can add members into groups
 
 ## Views
