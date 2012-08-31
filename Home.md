@@ -6,10 +6,14 @@
 * labels and dropdown values defined in custom_values
 * values get saved in applications/tblmembers
 
+## groups
+* only a super-admin or 1st level view can add members into groups
+
 ## Views
 * currently either ordinary members can be given view rights or separate view users can be created
 
 ### Sports version
+* membership in a suborganization is saved in table 'groups_members'
 * _allowed_views keeps record of views that are available to the view that is logged in
 
 ## Helper files
