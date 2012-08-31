@@ -9,5 +9,8 @@
 ## Views
 * currently either ordinary members can be given view rights or separate view users can be created
 
+### Sports version
+* _allowed_views keeps record of views that are available to the view that is logged in
+
 ## Helper files
 * _summary.php counts how many views users there are
