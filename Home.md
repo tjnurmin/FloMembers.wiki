@@ -24,5 +24,16 @@
  * adding to group is connected to view; a person belongs to a certain group in a certain role as part of a view
 * _allowed_views keeps record of views that are available to the view that is logged in
 
+## Search
+
+ * search can seek boolean fields too
+  * setting in coreConfig if boolean search is in use
+  * currently boolean searches hardcoded in search; these should be rewritten
+
+## Misc
+
+ * is_foreign -setting defines whether Finnish bank transfer form is shown in invoices
+  * if is_foreign is checked, member is not included in report on postcode distribution
+
 ## Helper files
 * _summary.php counts how many views users there are
