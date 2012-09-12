@@ -30,6 +30,12 @@
   * setting in coreConfig if boolean search is in use
   * currently boolean searches hardcoded in search; these should be rewritten
 
+## Invoices
+
+ * reference number: year, padding zeros, autoincrement + "tarkiste" 
+ * if member is written a separate invoice (e.g. before mass invoicing), invoice is marked as individual invoice (is_midyear = 1)
+  * these members will not receive another invoice in the mass invoicing
+
 ## Misc
 
  * is_foreign -setting defines whether Finnish bank transfer form is shown in invoices
