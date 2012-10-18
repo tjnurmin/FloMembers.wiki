@@ -6,6 +6,9 @@
 * labels and dropdown values defined in custom_values
 * values get saved in applications/tblmembers
 
+## Export
+### Sports version
+
 ## Groups
 * only a super-admin or 1st level view can add members into groups
 
@@ -19,7 +22,6 @@
 * views cannot see member's views
 
 ### Sports version
-* customized export features
 * membership in a suborganization is saved in table 'groups_members'
  * views_members depends on groups_members so it is a view instead of an actual table
  * adding to group is connected to view; a person belongs to a certain group in a certain role as part of a view
