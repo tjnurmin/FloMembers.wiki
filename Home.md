@@ -38,6 +38,7 @@
  * reference number: year, padding zeros, autoincrement + "tarkiste" 
  * if member is written a separate invoice (e.g. before mass invoicing), invoice is marked as individual invoice (is_midyear = 1)
   * these members will not receive another invoice in the mass invoicing
+ * if invoicing address field is given in member info, this custom invoicing address overwrites normal member info in invoices
 
 ## Misc
 
