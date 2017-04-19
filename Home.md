@@ -47,6 +47,3 @@
 
 ## Helper files
 * _summary.php counts how many views users there are
-
-## Plugins
-* see https://github.com/tjnurmin/FloMembers/wiki/Plugins
